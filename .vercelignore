@@ -1,0 +1,20 @@
+# Só o necessário para a função (api/ + forum/) e os estáticos (public/) vão para a Vercel.
+tests/
+scripts/
+data/
+.vscode/
+.env
+.env.local
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+# versões antigas mantidas no repositório apenas como histórico (não são usadas em produção)
+backend/
+frontend/
+run.py
+run_local.py
+run.sh
+run.bat
+requirements-dev.txt
